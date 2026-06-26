@@ -36,7 +36,7 @@ kyber-side-channel-analysis/
 
 ### 2. CPA Baseline Attack
 - Correlation Power Analysis applied across 256 polynomial coefficients
-- Achieved full key recovery — confirms exploitable leakage exists
+- Leakage confirmed in NTT Montgomery multiplication intermediates
 
 ### 3. POI Selection & Leakage Localization
 - For each of 256 coefficients, computed Pearson correlation between power samples and the Hamming Weight of the Montgomery multiplication intermediate value `(a * sk * R_inv) mod Q`
