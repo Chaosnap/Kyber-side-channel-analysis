@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1 Score (%),Leakage Score
+Random Forest,77.0,78.57,80.0,79.28,0.64688
+SVM,69.17,73.62,68.48,70.96,0.64688
+Random Forest (Post-Mitigation),49.17,53.54,57.27,55.34,0.091143
+SVM (Post-Mitigation),52.33,56.51,57.88,57.19,0.091143
